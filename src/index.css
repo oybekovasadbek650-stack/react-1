@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1E1E2E;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px 40px;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: 10px;
+  margin-bottom: 40px;
+}
+
+.logo-blue {
+  color: #4EA8DE;
+}
+
+.logo-purple {
+  color: #5E60CE;
+}
+
+.input-wrapper {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 540px;
+}
+
+.task-input {
+  flex: 1;
+  padding: 16px;
+  background-color: #262626;
+  border: 1px solid #5E60CE;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+.task-input::placeholder {
+  color: #777;
+}
+
+.add-btn {
+  padding: 16px 20px;
+  background-color: #4EA8DE;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #5E60CE;
+}
+
+/* TASK LIST */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* TASK ITEM */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #262626;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.task-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #5E60CE;
+  cursor: pointer;
+}
+
+.task-text {
+  flex: 1;
+  color: #fff;
+  font-size: 16px;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.task-item button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.task-item button:hover {
+  opacity: 1;
+}
+/* TASK INFO */
+.task-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.counter {
+  display: flex;
+  gap: 16px;
+  color: #4EA8DE;
+  font-size: 14px;
+}
+
+.counter strong {
+  color: #fff;
+}
+
+/* FILTER BUTTONS */
+.filters {
+  display: flex;
+  gap: 4px;
+}
+
+.filter-btn {
+  background: none;
+  border: 1px solid #333;
+  color: #777;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: #4EA8DE;
+  color: #4EA8DE;
+}
+
+.filter-btn.active {
+  border-color: #5E60CE;
+  color: #5E60CE;
+}
